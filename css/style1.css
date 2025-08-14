@@ -1,0 +1,33 @@
+h4{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left:-202px ;
+}
+.z1{
+    text-align: center;
+    margin-top: 12px;
+    margin-right: 218px;
+    margin-left: 264px;
+    border: 2px solid wheat;
+    border-radius: 7px;
+    padding-bottom: 12px;
+    padding-top: 8px;
+    background-color: aliceblue;
+}
+.a1{
+    margin-left: -2px;
+    width: 403px;
+    height: 34px;
+}
+.a3{
+    margin-left: 300px;
+    border-radius: 5px;
+}
+.a2{
+    background-color: blue;
+    color: aliceblue;
+    border-radius: 5px;
+    border: 2px solid blue;
+}
+body{
+    background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 20%, rgba(90, 253, 40, 1) 42%, rgba(59, 184, 201, 1) 81%, rgba(252, 176, 69, 1) 100%);
+}

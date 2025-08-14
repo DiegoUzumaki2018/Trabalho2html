@@ -1,0 +1,89 @@
+.a2{
+    margin-left: 12px;
+}
+h2{
+    text-transform: uppercase;
+    font-size: 45px;
+    text-align: center;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 20%, rgba(5, 173, 139, 1) 51%, rgba(0, 212, 255, 1) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color:transparent ;
+
+}
+.a1{
+    text-align: center;
+}
+h5{
+    margin-left: -400px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+h6{
+    margin-top: 12px;
+    margin-bottom: 8px;
+    margin-left: -480px;
+}
+.a4{
+    margin-left: -480px;
+}
+.principal{
+    display: flex;
+    
+}
+.p2{
+   margin-left: 208px;
+   margin-top: 9px;
+   border: 3px solid rgb(116, 114, 114);
+   border-radius: 5px;
+   height: 34px;
+   padding-top: 4px;
+}
+.p3{
+    margin-left: 15px;
+    margin-top: 9px;
+     border: 3px solid rgb(116, 114, 114);
+   border-radius: 5px;
+   height: 34px;
+   padding-top: 4px;
+}
+.p4{
+    margin-left: 15px;
+    margin-top: 9px;
+     border: 3px solid rgb(116, 114, 114);
+   border-radius: 5px;
+   height: 34px;
+   padding-top: 4px;
+}
+.a5{
+    margin-top: 12px;
+    width: 544px;
+    height: 33px;
+}
+.a6{
+    margin-top: 12px;
+    width: 544px;
+    height: 33px;
+}
+p{
+    font-size: 10px;
+    margin-top: 12px;
+}
+.a7{
+    margin-top: 12px;
+    background-color: green;
+    color: aliceblue;
+    border-radius: 5px;
+    height: 45px;
+    width: 150px;
+    margin-bottom: 7px;
+}
+.a8{
+    text-decoration: none;
+    margin-top: 7px;
+}
+.a1{
+    margin-left: 550px;
+    margin-right: 550px;
+    border: 1px solid wheat;
+    border-radius: 5px;
+}
